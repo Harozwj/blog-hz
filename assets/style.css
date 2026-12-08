@@ -31,8 +31,9 @@ a { color: var(--laranja-escuro); }
 /* Topo */
 .topo { position: sticky; top: 0; z-index: 10; background: rgba(251,248,244,.92); backdrop-filter: blur(10px); border-bottom: 1px solid var(--linha); }
 .topo-in { display: flex; align-items: center; justify-content: space-between; height: 64px; }
-.marca { display: flex; align-items: baseline; gap: 10px; text-decoration: none; }
+.marca { display: flex; align-items: center; gap: 10px; text-decoration: none; }
 .marca-hrz { font-family: var(--serif); font-weight: 700; font-size: 24px; color: var(--laranja); letter-spacing: .04em; }
+.marca-logo { display: block; height: 36px; width: auto; }
 .marca-blog { font-size: 14px; color: var(--grafite); font-weight: 500; }
 nav { display: flex; gap: 22px; align-items: center; }
 nav a { color: var(--grafite); text-decoration: none; font-size: 14px; font-weight: 500; }
@@ -113,6 +114,7 @@ nav .nav-cta { color: var(--laranja-escuro); }
 /* Rodapé */
 .rodape { background: var(--grafite-escuro); color: #9AA4AC; padding: 40px 0; font-size: 14px; }
 .rodape-in { display: grid; gap: 18px; }
+.rodape-logo { display: block; height: 48px; width: auto; }
 .rodape p { margin: 4px 0 0; }
 .rodape-links { display: flex; gap: 20px; flex-wrap: wrap; }
 .rodape-links a { color: #D5DADF; text-decoration: none; }
