@@ -1,22 +1,26 @@
+{%- assign idioma = page.lang | default: "pt" -%}
+{%- assign t = site.data.i18n[idioma] -%}
 <section class="captura" id="carta">
   <div class="wrap captura-in">
     <div class="captura-texto">
-      <div class="rotulo rotulo-claro">Toda terça, no seu e-mail</div>
-      <h2>Carta de Quadra</h2>
-      <p>A leitura de treinador sobre o que acontece no circuito, um vira-chave para quem assiste e um conceito para levar ao próximo jogo. Grátis.</p>
+      <div class="rotulo rotulo-claro">{{ t.captura_rotulo }}</div>
+      <h2>{{ t.captura_titulo }}</h2>
+      <p>{{ t.captura_texto }}</p>
     </div>
-    <form class="captura-form" data-origem="{{ include.origem | default: 'blog' }}" novalidate>
-      <input type="text" name="nome" placeholder="Seu primeiro nome" autocomplete="given-name">
-      <input type="email" name="email" placeholder="Seu melhor e-mail" autocomplete="email" required>
+    <form class="captura-form" data-origem="{{ include.origem | default: 'blog' }}" data-idioma="{{ idioma }}"
+      data-msg-email="{{ t.erro_email }}" data-msg-perfil="{{ t.erro_perfil }}" data-msg-consentimento="{{ t.erro_consentimento }}"
+      data-msg-erro="{{ t.erro_envio }}" data-msg-enviando="{{ t.captura_enviando }}" data-msg-ok="{{ t.captura_ok }}" novalidate>
+      <input type="text" name="nome" placeholder="{{ t.captura_nome }}" autocomplete="given-name">
+      <input type="email" name="email" placeholder="{{ t.captura_email }}" autocomplete="email" required>
       <select name="perfil" required>
-        <option value="">Quem é você no tênis?</option>
-        <option value="treinador">Treinador ou professor</option>
-        <option value="pais">Pai ou mãe de atleta</option>
-        <option value="jogador">Jogador</option>
-        <option value="academia">Academia ou clube</option>
+        <option value="">{{ t.captura_perfil }}</option>
+        <option value="treinador">{{ t.perfil_treinador }}</option>
+        <option value="pais">{{ t.perfil_pais }}</option>
+        <option value="jogador">{{ t.perfil_jogador }}</option>
+        <option value="academia">{{ t.perfil_academia }}</option>
       </select>
-      <label class="consentimento"><input type="checkbox" name="consentimento" value="sim" required> Aceito receber e-mails da HRZ. Posso sair quando quiser.</label>
-      <button type="submit" class="botao">Quero receber</button>
+      <label class="consentimento"><input type="checkbox" name="consentimento" value="sim" required> {{ t.captura_consentimento }}</label>
+      <button type="submit" class="botao">{{ t.captura_botao }}</button>
       <p class="captura-msg" role="status" aria-live="polite"></p>
     </form>
   </div>

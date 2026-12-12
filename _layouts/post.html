@@ -1,6 +1,8 @@
 ---
 layout: default
 ---
+{%- assign idioma = page.lang | default: "pt" -%}
+{%- assign t = site.data.i18n[idioma] -%}
 <article class="artigo">
   <header class="artigo-topo wrap-estreito">
     {% if page.categoria %}<div class="rotulo">{{ page.categoria }}</div>{% endif %}
@@ -8,7 +10,7 @@ layout: default
     {% if page.description %}<p class="linha-fina">{{ page.description }}</p>{% endif %}
     <div class="autor">
       <img src="{{ site.autor.foto }}" alt="{{ site.autor.nome }}" width="44" height="44">
-      <div><strong>{{ site.autor.nome }}</strong><span>{{ page.date | date: "%d/%m/%Y" }} · {{ content | number_of_words | divided_by: 200 | plus: 1 }} min de leitura</span></div>
+      <div><strong>{{ site.autor.nome }}</strong><span>{{ page.date | date: t.formato_data }} · {{ content | number_of_words | divided_by: 200 | plus: 1 }} {{ t.min_leitura }}</span></div>
     </div>
   </header>
 
@@ -19,10 +21,10 @@ layout: default
 
     {% if page.produto_nome %}
     <aside class="produto">
-      <div class="rotulo rotulo-claro">Para ir além</div>
+      <div class="rotulo rotulo-claro">{{ t.para_ir_alem }}</div>
       <h3>{{ page.produto_nome }}</h3>
       {% if page.produto_frase %}<p>{{ page.produto_frase }}</p>{% endif %}
-      <a class="botao" href="{{ page.produto_link }}?utm_source=blog&utm_medium=artigo&utm_campaign={{ page.slug }}">Conhecer agora</a>
+      <a class="botao" href="{{ page.produto_link }}?utm_source=blog&utm_medium=artigo&utm_campaign={{ page.slug }}">{{ t.conhecer_agora }}</a>
     </aside>
     {% endif %}
   </div>

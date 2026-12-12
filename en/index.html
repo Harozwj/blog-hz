@@ -1,0 +1,63 @@
+---
+layout: default
+title: Haroldo's Blog
+description: "A coach's read on tennis, training and the business of sport. By Haroldo Zwetsch Jr., creator of the H360 Method."
+ref: home
+permalink: /en/
+---
+{%- assign artigos = site.posts | where: "lang", "en" -%}
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-texto">
+      <div class="rotulo">Tennis · Coaching · The business of sport</div>
+      <h1>Tennis, read by someone who has been developing players for over 30 years.</h1>
+      <p>Every week, an article on what is changing in the game, in coaching and in the tennis business, through the lens of the H360 Method.</p>
+      <div class="hero-botoes">
+        <a class="botao" href="#carta">Get the Court Letter</a>
+        <a class="botao botao-linha" href="#artigos">Read the articles</a>
+      </div>
+    </div>
+    <figure class="hero-foto">
+      <img src="{{ site.autor.foto }}" alt="{{ site.autor.nome }}">
+      <figcaption><strong>{{ site.autor.nome }}</strong><span>{{ site.autor.cargo_en }}</span></figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="artigos" id="artigos">
+  <div class="wrap">
+    <div class="secao-topo">
+      <h2>Latest articles</h2>
+      <p>Reading, decision and execution, on and off the court.</p>
+    </div>
+    {% if artigos.size > 0 %}
+    <div class="grade">
+      {% for post in artigos limit: 12 %}
+      <a class="cartao" href="{{ post.url | relative_url }}">
+        {% if post.imagem %}<div class="cartao-img" style="background-image:url('{{ post.imagem }}')"></div>{% endif %}
+        <div class="cartao-corpo">
+          {% if post.categoria %}<div class="rotulo">{{ post.categoria }}</div>{% endif %}
+          <h3>{{ post.title }}</h3>
+          <p>{{ post.description | default: post.excerpt | strip_html | truncate: 140 }}</p>
+          <span class="cartao-data">{{ post.date | date: "%b %-d, %Y" }}</span>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+    {% else %}
+    <p class="vazio">The first article is coming this week.</p>
+    {% endif %}
+  </div>
+</section>
+
+<section class="ponte">
+  <div class="wrap ponte-in">
+    <div>
+      <h2>Want to go beyond the article?</h2>
+      <p>Courses, books and mentoring for coaches, families, players and academies.</p>
+    </div>
+    <a class="botao" href="{{ site.site_vendas }}?utm_source=blog_en&utm_medium=home">See courses and mentoring</a>
+  </div>
+</section>
+
+{% include captura.html origem="home" %}

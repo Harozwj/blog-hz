@@ -1,7 +1,9 @@
 ---
 layout: default
 title: Blog do Haroldo
+ref: home
 ---
+{%- assign artigos = site.posts | where: "lang", "pt" -%}
 <section class="hero">
   <div class="wrap hero-in">
     <div class="hero-texto">
@@ -26,9 +28,9 @@ title: Blog do Haroldo
       <h2>Artigos recentes</h2>
       <p>Leitura, decisão e execução, dentro e fora da quadra.</p>
     </div>
-    {% if site.posts.size > 0 %}
+    {% if artigos.size > 0 %}
     <div class="grade">
-      {% for post in site.posts limit: 12 %}
+      {% for post in artigos limit: 12 %}
       <a class="cartao" href="{{ post.url | relative_url }}">
         {% if post.imagem %}<div class="cartao-img" style="background-image:url('{{ post.imagem }}')"></div>{% endif %}
         <div class="cartao-corpo">

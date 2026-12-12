@@ -1,5 +1,11 @@
+{%- assign idioma = page.lang | default: "pt" -%}
+{%- assign t = site.data.i18n[idioma] -%}
+{%- assign outro_idioma = "en" -%}{%- if idioma == "en" -%}{%- assign outro_idioma = "pt" -%}{%- endif -%}
+{%- assign link_outro = site.data.i18n[outro_idioma].home -%}
+{%- assign todos_docs = site.posts | concat: site.pages -%}
+{%- if page.ref -%}{%- for d in todos_docs -%}{%- if d.ref == page.ref and d.lang == outro_idioma -%}{%- assign link_outro = d.url -%}{%- endif -%}{%- endfor -%}{%- endif -%}
 <!doctype html>
-<html lang="pt-BR">
+<html lang="{{ t.html_lang }}">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -9,6 +15,11 @@
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="{{ '/assets/style.css' | relative_url }}">
   {% feed_meta %}
+  {%- if page.ref %}
+  {%- for d in todos_docs %}{% if d.ref == page.ref %}
+  <link rel="alternate" hreflang="{{ site.data.i18n[d.lang].html_lang }}" href="{{ d.url | absolute_url }}">
+  {%- endif %}{% endfor %}
+  {%- endif %}
   {% if site.meta_pixel_id != "" %}
   <script>
     !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
@@ -19,11 +30,12 @@
 <body>
   <header class="topo">
     <div class="wrap topo-in">
-      <a class="marca" href="{{ '/' | relative_url }}"><img class="marca-logo" src="{{ '/assets/img/logo-hrz.png' | relative_url }}" alt="HRZ" width="96" height="36"><span class="marca-blog">Blog do Haroldo</span></a>
+      <a class="marca" href="{{ t.home | relative_url }}"><img class="marca-logo" src="{{ '/assets/img/logo-hrz.png' | relative_url }}" alt="HRZ" width="96" height="36"><span class="marca-blog">{{ t.blog_nome }}</span></a>
       <nav>
-        <a href="{{ '/' | relative_url }}#artigos">Artigos</a>
-        <a href="{{ site.site_vendas }}?utm_source=blog&utm_medium=menu">Cursos e mentorias</a>
-        <a class="nav-cta" href="#carta">Carta de Quadra</a>
+        <a href="{{ t.home | relative_url }}#artigos">{{ t.nav_artigos }}</a>
+        <a href="{{ site.site_vendas }}?utm_source=blog&utm_medium=menu">{{ t.nav_cursos }}</a>
+        <a class="nav-cta" href="#carta">{{ t.nav_carta }}</a>
+        <a class="nav-idioma" href="{{ link_outro | relative_url }}" hreflang="{{ site.data.i18n[outro_idioma].html_lang }}" title="{{ t.troca_idioma_titulo }}">{{ t.troca_idioma }}</a>
       </nav>
     </div>
   </header>
@@ -34,7 +46,7 @@
     <div class="wrap rodape-in">
       <div>
         <img class="rodape-logo" src="{{ '/assets/img/logo-hrz-negativo.png' | relative_url }}" alt="HRZ" width="128" height="48">
-        <p>Paixão. Método. Resultado.</p>
+        <p>{{ t.rodape_lema }}</p>
       </div>
       <div class="rodape-links">
         <a href="{{ site.site_vendas }}?utm_source=blog&utm_medium=rodape">hrzmentoria.com.br</a>

@@ -9,6 +9,7 @@ permalink: /:title/
 autor:
   nome: "Haroldo Zwetsch Jr."
   cargo: "Treinador há mais de 30 anos · Criador do Método H360 · CEO do CFTRP"
+  cargo_en: "Tennis coach for 30+ years · Creator of the H360 Method · CEO of CFTRP"
   foto: "https://lh3.googleusercontent.com/d/1pRGAZKzotr_LCwLyHY97u6RtlNC8HFX9=w900"
 
 site_vendas: "https://hrzmentoria.com.br"
@@ -29,8 +30,15 @@ plugins:
   - jekyll-feed
 
 defaults:
+  - scope: { path: "" }
+    values: { lang: "pt" }
   - scope: { path: "", type: "posts" }
     values: { layout: "post" }
+  # Tudo que está na pasta en/ é a versão em inglês, publicada em /en/.
+  - scope: { path: "en" }
+    values: { lang: "en" }
+  - scope: { path: "en", type: "posts" }
+    values: { layout: "post", lang: "en", permalink: "/en/:title/" }
 
 exclude: [README.md]
 

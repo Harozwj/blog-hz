@@ -2,6 +2,7 @@
 title: "O jogador que sabe bater, mas não sabe jogar"
 description: "Por que tanto aluno com golpe bonito trava no jogo, e como o treino resolve isso com leitura, decisão e execução."
 categoria: "Treinamento"
+ref: jogador-que-sabe-bater
 imagem: "https://lh3.googleusercontent.com/d/1ybWWLEafmgZITKlbTvlZxeK747Yyz9k7=w1600"
 produto_nome: "Como Estruturar Sessões de Treino de Tênis"
 produto_frase: "O passo a passo para montar cada sessão com objetivo, critério de sucesso e progressão."

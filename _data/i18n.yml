@@ -1,0 +1,66 @@
+# Textos da interface do blog em cada idioma.
+# Use nos layouts com: {% assign t = site.data.i18n[idioma] %} e {{ t.chave }}
+pt:
+  html_lang: pt-BR
+  home: /
+  blog_nome: Blog do Haroldo
+  nav_artigos: Artigos
+  nav_cursos: Cursos e mentorias
+  nav_carta: Carta de Quadra
+  troca_idioma: EN
+  troca_idioma_titulo: Read in English
+  rodape_lema: Paixão. Método. Resultado.
+  formato_data: "%d/%m/%Y"
+  min_leitura: min de leitura
+  para_ir_alem: Para ir além
+  conhecer_agora: Conhecer agora
+  captura_rotulo: Toda terça, no seu e-mail
+  captura_titulo: Carta de Quadra
+  captura_texto: A leitura de treinador sobre o que acontece no circuito, um vira-chave para quem assiste e um conceito para levar ao próximo jogo. Grátis.
+  captura_nome: Seu primeiro nome
+  captura_email: Seu melhor e-mail
+  captura_perfil: Quem é você no tênis?
+  perfil_treinador: Treinador ou professor
+  perfil_pais: Pai ou mãe de atleta
+  perfil_jogador: Jogador
+  perfil_academia: Academia ou clube
+  captura_consentimento: Aceito receber e-mails da HRZ. Posso sair quando quiser.
+  captura_botao: Quero receber
+  captura_enviando: Enviando...
+  captura_ok: "Pronto! Confira o seu e-mail agora: a primeira mensagem já está chegando. 🙌🎾"
+  erro_email: Confira o seu e-mail.
+  erro_perfil: Escolha quem você é no tênis.
+  erro_consentimento: Marque a autorização para receber os e-mails.
+  erro_envio: Não consegui enviar agora. Tente de novo em instantes.
+en:
+  html_lang: en
+  home: /en/
+  blog_nome: Haroldo's Blog
+  nav_artigos: Articles
+  nav_cursos: Courses and mentoring
+  nav_carta: Court Letter
+  troca_idioma: PT
+  troca_idioma_titulo: Ler em português
+  rodape_lema: Passion. Method. Results.
+  formato_data: "%b %-d, %Y"
+  min_leitura: min read
+  para_ir_alem: Go further
+  conhecer_agora: Learn more
+  captura_rotulo: Every Tuesday, in your inbox
+  captura_titulo: Court Letter
+  captura_texto: A coach's read on what is happening on tour, a mindset shift for parents watching from the stands and one idea to take into your next match. Free.
+  captura_nome: Your first name
+  captura_email: Your best email
+  captura_perfil: Who are you in tennis?
+  perfil_treinador: Coach or teaching pro
+  perfil_pais: Parent of a player
+  perfil_jogador: Player
+  perfil_academia: Academy or club
+  captura_consentimento: I agree to receive emails from HRZ. I can unsubscribe at any time.
+  captura_botao: Sign me up
+  captura_enviando: Sending...
+  captura_ok: "Done! Check your inbox now: your first email is on its way. 🙌🎾"
+  erro_email: Please check your email address.
+  erro_perfil: Tell us who you are in tennis.
+  erro_consentimento: Please tick the box to agree to receive emails.
+  erro_envio: Something went wrong. Please try again in a moment.
