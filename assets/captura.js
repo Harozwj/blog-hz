@@ -40,7 +40,7 @@
         ok.textContent = texto('ok', 'Pronto! Confira o seu e-mail agora: a primeira mensagem já está chegando. 🙌🎾');
         form.innerHTML = '';
         form.appendChild(ok);
-        if (window.fbq) { window.fbq('track', 'Lead', { content_name: idioma === 'en' ? 'Court Letter' : 'Carta de Quadra', perfil: corpo.perfil }); }
+        if (window.fbq) { window.fbq('track', 'Lead', { content_name: idioma === 'en' ? 'Carta de Quadra (EN)' : 'Carta de Quadra', perfil: corpo.perfil }); }
       }).catch(function () {
         botao.disabled = false;
         botao.textContent = textoBotao;
