@@ -7,7 +7,7 @@ ref: o-erro-de-corrigir-tudo
 imagem: "https://lh3.googleusercontent.com/d/1pRGAZKzotr_LCwLyHY97u6RtlNC8HFX9=w1600"
 produto_nome: "Como Estruturar Sessões de Treino de Tênis"
 produto_frase: "Para transformar essa escolha em rotina, o material Como Estruturar Sessões de Treino de Tênis ajuda você a montar cada sessão com objetivo, critério de sucesso e progressão."
-produto_link: "https://www.hrzmentoria.com.br/estruturar-sessoes-de-treino/"
+produto_link: "https://hrzmentoria.com.br/estruturar-sessoes-de-treino/"
 ---
 
 Cesta de bolas ao lado, aluno de 14 anos na linha de fundo, trabalhando a paralela de forehand. A primeira bola vai na rede. O treinador fala: “Gira mais o ombro, abre a base, solta o punho, termina alto e olha a bola.”

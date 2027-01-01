@@ -7,7 +7,7 @@ ref: um-foco-por-vez-o
 imagem: "https://lh3.googleusercontent.com/d/1pRGAZKzotr_LCwLyHY97u6RtlNC8HFX9=w1600"
 produto_nome: "Como Estruturar Sessões de Treino de Tênis"
 produto_frase: "Para transformar um foco por bloco em rotina, monte cada sessão com objetivo, critério de sucesso e progressão. O passo a passo está em Como Estruturar Sessões de Treino de Tênis."
-produto_link: "https://www.hrzmentoria.com.br/estruturar-sessoes-de-treino/"
+produto_link: "https://hrzmentoria.com.br/estruturar-sessoes-de-treino/"
 ---
 
 Quadra 3, fim de tarde. Um aluno meu de 14 anos treina o forehand cruzado. O treinador observa três bolas e já enxerga cinco erros: empunhadura, cotovelo, pé de trás, finalização e posição na quadra.

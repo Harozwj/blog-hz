@@ -6,7 +6,7 @@ ref: jogador-que-sabe-bater
 imagem: "https://lh3.googleusercontent.com/d/1ybWWLEafmgZITKlbTvlZxeK747Yyz9k7=w1600"
 produto_nome: "Como Estruturar Sessões de Treino de Tênis"
 produto_frase: "O passo a passo para montar cada sessão com objetivo, critério de sucesso e progressão."
-produto_link: "https://www.hrzmentoria.com.br/estruturar-sessoes-de-treino/"
+produto_link: "https://hrzmentoria.com.br/estruturar-sessoes-de-treino/"
 ---
 
 Todo treinador já viu essa cena. No treino, o aluno bate bonito: forehand limpo, backhand firme, bola profunda. Chega o jogo e tudo desmonta. Erra bola fácil, escolhe o lado errado, ataca na hora de defender.

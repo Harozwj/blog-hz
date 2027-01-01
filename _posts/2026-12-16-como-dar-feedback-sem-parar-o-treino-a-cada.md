@@ -7,7 +7,7 @@ ref: como-dar-feedback-sem-parar
 imagem: "https://lh3.googleusercontent.com/d/1pRGAZKzotr_LCwLyHY97u6RtlNC8HFX9=w1600"
 produto_nome: "Como Estruturar Sessões de Treino de Tênis"
 produto_frase: "Decidir antes da sessão qual é o foco, o critério de sucesso e o momento de falar é parte do trabalho de quem forma, e o material Como Estruturar Sessões de Treino de Tênis ajuda a montar cada sessão com objetivo, critério e progressão."
-produto_link: "https://www.hrzmentoria.com.br/estruturar-sessoes-de-treino/"
+produto_link: "https://hrzmentoria.com.br/estruturar-sessoes-de-treino/"
 ---
 
 O aluno joga um backhand na rede. O treinador levanta a mão e para tudo. Explica por quarenta segundos: cotovelo, ponto de contato, base. O aluno diz “entendi” e volta a bater.

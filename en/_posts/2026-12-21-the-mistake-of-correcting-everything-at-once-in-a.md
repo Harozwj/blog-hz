@@ -7,7 +7,7 @@ ref: o-erro-de-corrigir-tudo
 imagem: "https://lh3.googleusercontent.com/d/1pRGAZKzotr_LCwLyHY97u6RtlNC8HFX9=w1600"
 produto_nome: "How to Structure Tennis Training Sessions"
 produto_frase: "To turn this choice into a routine, the material Como Estruturar Sessões de Treino de Tênis (How to Structure Tennis Training Sessions) helps you build each session with a goal, a success criterion and a progression. (Material in Portuguese.)"
-produto_link: "https://www.hrzmentoria.com.br/estruturar-sessoes-de-treino/"
+produto_link: "https://hrzmentoria.com.br/estruturar-sessoes-de-treino/"
 ---
 
 Basket of balls beside me, a 14-year-old student on the baseline, working on the down-the-line forehand. The first ball goes into the net. The coach says: "Turn your shoulder more, open your stance, loosen your wrist, finish high and watch the ball."

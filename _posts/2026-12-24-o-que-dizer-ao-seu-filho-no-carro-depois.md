@@ -7,7 +7,7 @@ ref: o-que-dizer-ao-seu
 imagem: "https://lh3.googleusercontent.com/d/1ybWWLEafmgZITKlbTvlZxeK747Yyz9k7=w1600"
 produto_nome: "Jornada do Tênis"
 produto_frase: "Se você quer que seu filho leia o jogo, decida e execute com mais clareza, conheça a Jornada do Tênis, do Haroldo, que forma o jogador com método e processo."
-produto_link: "https://www.hrzmentoria.com.br/jornada-do-tenis/"
+produto_link: "https://hrzmentoria.com.br/jornada-do-tenis/"
 ---
 
 Sábado, fim de tarde, torneio na cidade vizinha. Um aluno meu de 14 anos perdeu em três sets, depois de ter vantagem no segundo. Guardou as raquetes em silêncio e entrou no carro.
