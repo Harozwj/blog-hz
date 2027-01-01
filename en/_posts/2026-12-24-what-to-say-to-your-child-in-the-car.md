@@ -7,7 +7,7 @@ ref: o-que-dizer-ao-seu
 imagem: "https://lh3.googleusercontent.com/d/1ybWWLEafmgZITKlbTvlZxeK747Yyz9k7=w1600"
 produto_nome: "Jornada do Tênis"
 produto_frase: "If you want your child to read the game, decide and execute with more clarity, get to know Jornada do Tênis, by Haroldo, which develops the player with method and process. (Material in Portuguese.)"
-produto_link: "https://www.hrzmentoria.com.br/jornada-do-tenis/"
+produto_link: "https://hrzmentoria.com.br/jornada-do-tenis/"
 ---
 
 Saturday, late afternoon, a tournament in the next town. A 14-year-old student of mine had just lost in three sets after holding an advantage in the second. He packed his rackets in silence and got in the car.

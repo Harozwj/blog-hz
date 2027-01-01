@@ -7,7 +7,7 @@ ref: como-dar-feedback-sem-parar
 imagem: "https://lh3.googleusercontent.com/d/1pRGAZKzotr_LCwLyHY97u6RtlNC8HFX9=w1600"
 produto_nome: "How to Structure Tennis Training Sessions"
 produto_frase: "Deciding before the session what the focus is, what counts as success and when to speak is part of the job of anyone who develops players, and the material Como Estruturar Sessões de Treino de Tênis (How to Structure Tennis Practice Sessions) helps you build each session with an objective, a criterion and a progression. (Material in Portuguese.)"
-produto_link: "https://www.hrzmentoria.com.br/estruturar-sessoes-de-treino/"
+produto_link: "https://hrzmentoria.com.br/estruturar-sessoes-de-treino/"
 ---
 
 A student hits a backhand into the net. The coach raises a hand and stops everything. He explains for forty seconds: elbow, contact point, base. The student says “got it” and goes back to hitting.

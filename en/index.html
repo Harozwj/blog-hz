@@ -50,13 +50,36 @@ permalink: /en/
   </div>
 </section>
 
+{%- assign cartas = site.pages | where_exp: "p", "p.url contains '/en/letter/'" | sort: "date" | reverse -%}
+{% if cartas.size > 0 %}
+<section class="artigos" id="letters">
+  <div class="wrap">
+    <div class="secao-topo">
+      <h2>Weekly letters</h2>
+      <p>Past issues of Carta de Quadra, in English.</p>
+    </div>
+    <div class="grade">
+      {% for carta in cartas %}
+      <a class="cartao" href="{{ carta.url | relative_url }}">
+        <div class="cartao-corpo">
+          <h3>{{ carta.title }}</h3>
+          <p>{{ carta.description | truncate: 140 }}</p>
+          <span class="cartao-data">{{ carta.date | date: "%b %-d, %Y" }}</span>
+        </div>
+      </a>
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}
+
 <section class="ponte">
   <div class="wrap ponte-in">
     <div>
       <h2>Want to go beyond the article?</h2>
       <p>Courses, books and mentoring for coaches, families, players and academies.</p>
     </div>
-    <a class="botao" href="{{ site.site_vendas }}?utm_source=blog_en&utm_medium=home">See courses and mentoring</a>
+    <a class="botao" href="{{ site.site_vendas }}/en/?utm_source=blog_en&utm_medium=home">See courses and mentoring</a>
   </div>
 </section>
 

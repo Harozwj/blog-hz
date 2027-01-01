@@ -32,6 +32,11 @@ pt:
   erro_perfil: Escolha quem você é no tênis.
   erro_consentimento: Marque a autorização para receber os e-mails.
   erro_envio: Não consegui enviar agora. Tente de novo em instantes.
+  cookies_texto: Posso medir a sua visita com o pixel da Meta? Isso me ajuda a saber quais artigos são úteis. Se recusar, o blog funciona igual.
+  cookies_saiba: Saiba mais
+  cookies_aceitar: Aceitar
+  cookies_recusar: Recusar
+  cookies_preferencias: Preferências de cookies
 en:
   html_lang: en
   home: /en/
@@ -64,3 +69,8 @@ en:
   erro_perfil: Tell us who you are in tennis.
   erro_consentimento: Please tick the box to agree to receive emails.
   erro_envio: Something went wrong. Please try again in a moment.
+  cookies_texto: May I measure your visit with the Meta pixel? It helps me see which articles are useful. If you decline, the blog works the same.
+  cookies_saiba: Learn more (in Portuguese)
+  cookies_aceitar: Accept
+  cookies_recusar: Decline
+  cookies_preferencias: Cookie preferences

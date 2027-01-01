@@ -7,7 +7,7 @@ ref: um-foco-por-vez-o
 imagem: "https://lh3.googleusercontent.com/d/1pRGAZKzotr_LCwLyHY97u6RtlNC8HFX9=w1600"
 produto_nome: "How to Structure Tennis Training Sessions"
 produto_frase: "To turn one focus per block into a routine, build each session with an objective, a success criterion and a progression. The step-by-step is in How to Structure Tennis Training Sessions. (Material in Portuguese.)"
-produto_link: "https://www.hrzmentoria.com.br/estruturar-sessoes-de-treino/"
+produto_link: "https://hrzmentoria.com.br/estruturar-sessoes-de-treino/"
 ---
 
 Court 3, late afternoon. A 14-year-old student of mine is working on his crosscourt forehand. The coach watches three balls and already sees five errors: grip, elbow, back foot, finish and court position.
